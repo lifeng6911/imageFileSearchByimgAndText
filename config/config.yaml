@@ -1,0 +1,58 @@
+database:
+  backup_enabled: true
+  backup_interval: 86400
+  db_file: data/index/metadata.db
+faiss:
+  index_file: data/index/faiss.index
+  index_type: Flat
+  metric: IP
+  normalize: true
+image:
+  max_image_size: 10485760
+  supported_formats:
+  - .jpg
+  - .jpeg
+  - .png
+  - .bmp
+  - .gif
+  - .webp
+  thumbnail_size:
+  - 300
+  - 300
+  watch_directory: c:\picture
+logging:
+  backup_count: 5
+  level: INFO
+  log_file: data/logs/app.log
+  max_size: 10485760
+model:
+  batch_size: 32
+  device: auto
+  local_path: ../data/models/models--OFA-Sys--chinese-clip-vit-large-patch14/snapshots/660941af70c6ff89ce658a1735404c0f3e536c38
+  name: chinese-clip-local
+monitor:
+  batch_interval: 5
+  batch_size: 10
+  debounce_seconds: 2
+  enabled: true
+paths:
+  data_dir: data
+  index_dir: data/index
+  log_dir: data/logs
+  model_dir: ../data/models/models--OFA-Sys--chinese-clip-vit-large-patch14/snapshots/660941af70c6ff89ce658a1735404c0f3e536c38
+  project_root: ..
+search:
+  cache_size: 100
+  enable_cache: true
+  min_similarity: 0.0
+  top_k: 20
+system:
+  app_name: ImageSearchAI
+  language: zh_CN
+  version: 1.0.0
+ui:
+  layout: wide
+  page_icon: 🔍
+  page_title: ImageSearchAI - 智能图片搜索
+  results_per_row: 4
+  theme: light

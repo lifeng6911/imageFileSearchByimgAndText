@@ -1,0 +1,31 @@
+# FileSearchA - 方案A优化版依赖包
+
+# 核心框架
+streamlit>=1.28.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# CLIP模型
+transformers>=4.36.0
+open-clip-torch>=2.20.0
+
+# 向量搜索
+faiss-cpu>=1.7.4  # 如果有GPU，可以改为 faiss-gpu
+
+# 图像处理
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# 数据处理
+numpy>=1.24.0
+pandas>=2.0.0
+
+# 配置和日志
+PyYAML>=6.0
+tqdm>=4.65.0
+
+# 文件监控
+watchdog>=3.0.0
+
+# 其他工具
+requests>=2.31.0
